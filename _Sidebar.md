@@ -1,7 +1,7 @@
 - ScriptManager
     * Scripts
         + [_ScriptBase_](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase)
-        + BasicScript
+        + [BasicScript](https://github.com/LtFlash/LtFlash.Common/wiki/BasicScript)
         + CalloutScriptBase
         + CaseController
         + CasesAggregator
@@ -10,4 +10,4 @@
         + TimerBasedSM
         + SequentialSM
         + AdvancedSM
-    * ScriptStartControllers
+    * [ScriptStartControllers](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptStartControllers)
