@@ -1,11 +1,13 @@
-* Scripts
-    + [_ScriptBase_](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase)
-    + BasicScript
-    + CalloutScriptBase
-    + CaseController
-    + CasesAggregator
-* Managers
-    + RandomScriptManager
-    + TimerBasedScriptManager
-    + SequentialScriptManager
-    + AdvancedScriptManager
+- ScriptManager
+    * Scripts
+        + [_ScriptBase_](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase)
+        + BasicScript
+        + CalloutScriptBase
+        + CaseController
+        + CasesAggregator
+    * Managers
+        + RandomScriptManager
+        + TimerBasedScriptManager
+        + SequentialScriptManager
+        + AdvancedScriptManager
+    * ScriptStartControllers
