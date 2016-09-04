@@ -2,7 +2,7 @@
     * Scripts
         + [_ScriptBase_](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase)
         + [BasicScript](https://github.com/LtFlash/LtFlash.Common/wiki/BasicScript)
-        + CalloutScriptBase
+        + [CalloutScriptBase](https://github.com/LtFlash/LtFlash.Common/wiki/CalloutScript)
         + CaseController
         + CasesAggregator
     * Managers
