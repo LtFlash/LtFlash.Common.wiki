@@ -1,8 +1,29 @@
 Base class for all script classes. It contains basic properties, declares abstract members and implements functions which are used by derived classes: _BasicScript_, _CalloutScriptBase_ etc.
-### Members
-* _bool_ __HasFinished__: 
-* _bool_ __Completed__:
-* _bool_ __HasFinishedSuccessfully__: HasFinished && Completed;
-* _bool_ __HasFinishedUnsuccessfully__: HasFinished && !Completed;
-* _bool_ __IsRunning__:
-* [IScriptStatus Status](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase.Status)
+## Members
+
+### Properties
+|Access|Name|Description|
+|----|----|-----------|
+|public|_bool_ __HasFinished__||
+|public|_bool_ __Completed__||
+|public|_bool_ __HasFinishedSuccessfully__|HasFinished && Completed|
+|public|_bool_ __HasFinishedUnsuccessfully__|HasFinished && !Completed|
+|public|_bool_ __IsRunning__||
+|public|[_IScriptStatus_ __Status__](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase.Status)||
+|protected|_IScriptStartController_ __StartController__|Holds instance of a start contoller.|
+|protected|Vector3 PlayerPos|Returns current position of a player.|
+
+### Functions
+
+|Access|Name|Description|
+|----|----|----|
+|public|_bool_ __CanBeStarted()__|Returns bool value which shows if the _StartController_ allows the script to be started|
+|public|_void_ __Start()__||
+|public|_void_ __Stop()__||
+|protected|_void_ __AddStage(Action stage)__||
+|protected|_void_ __ActivateStage(Action stage)__||
+|protected|_void_ __DeactivateStage(Action stage)__||
+|protected|_void_ __SwapStages(Action toDisable, Action toEnable)__||
+|protected|_void_ __Initialize()__||
+|protected|_void_ __Process()__||
+|protected|_void_ __End()__||
