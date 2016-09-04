@@ -10,6 +10,7 @@ _IScriptStatus_ contains of the following members:
 
 
 The _Status_ property might be used to dynamically change the path of execution within list of scripts registered to _AdvancedScriptManager_. It can be achieved by editing the content of _NextScripts_ list. Make sure entries on the list are not doubled!
+###Example:
 ```
 public override void Process()
 {
@@ -17,3 +18,4 @@ public override void Process()
     else this.Status.Add("script2");
 }
 ```
+In this example when `optionOne == true` the next script will be "script1", otherwise "script2" will be started when this script finish it's execution.
