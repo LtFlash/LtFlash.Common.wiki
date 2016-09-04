@@ -1,0 +1,1 @@
+_ScriptStatus.Status_ is a property member of _ScriptBase_. It represents a variable of type _ScriptStatus_ which stores parameters used by script managers to determine how to cooperate with said script.
