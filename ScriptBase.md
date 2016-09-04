@@ -6,11 +6,11 @@ Base class for all script classes. It contains basic properties, declares abstra
 |----|----|-----------|
 |public|_bool_ __HasFinished__||
 |public|_bool_ __Completed__||
-|public|_bool_ __HasFinishedSuccessfully__|HasFinished && Completed|
-|public|_bool_ __HasFinishedUnsuccessfully__|HasFinished && !Completed|
-|public|_bool_ __IsRunning__||
+|public|_bool_ __HasFinishedSuccessfully__|Returns _HasFinished_ && _Completed_|
+|public|_bool_ __HasFinishedUnsuccessfully__|Returns _HasFinished && !Completed_|
+|public|_bool_ __IsRunning__|Equals true if the script is being executed.|
 |public|[_IScriptStatus_ __Status__](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase.Status)||
-|protected|_IScriptStartController_ __StartController__|Holds instance of a start contoller.|
+|protected virtual|_IScriptStartController_ __StartController__|Holds instance of a start contoller.|
 |protected|Vector3 PlayerPos|Returns current position of a player.|
 
 ### Functions
@@ -18,12 +18,12 @@ Base class for all script classes. It contains basic properties, declares abstra
 |Access|Name|Description|
 |----|----|----|
 |public|_bool_ __CanBeStarted()__|Returns bool value which shows if the _StartController_ allows the script to be started|
-|public|_void_ __Start()__||
-|public|_void_ __Stop()__||
+|public|_void_ __Start()__|It starts executing the script without checking if _CanBeStarted()_|
+|public|_void_ __Stop()__|Stops the script.|
 |protected|_void_ __AddStage(Action stage)__||
 |protected|_void_ __ActivateStage(Action stage)__||
 |protected|_void_ __DeactivateStage(Action stage)__||
 |protected|_void_ __SwapStages(Action toDisable, Action toEnable)__||
-|protected|_void_ __Initialize()__||
-|protected|_void_ __Process()__||
-|protected|_void_ __End()__||
+|protected abstract|_void_ __Initialize()__||
+|protected abstract|_void_ __Process()__||
+|protected abstract|_void_ __End()__||
