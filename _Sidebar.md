@@ -3,3 +3,8 @@
     + CalloutScriptBase
     + CaseController
     + CasesAggregator
+* Managers
+    + RandomScriptManager
+    + TimerBasedScriptManager
+    + SequentialScriptManager
+    + AdvancedScriptManager
