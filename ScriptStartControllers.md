@@ -5,7 +5,7 @@ _ScriptStartControllers_ are responsible for deciding if a parent script can be 
 |Name|Description|
 |---|---|
 |UnconditionalStartController|Always allows a script to be started.|
-|DelayedStartController|Allows a script to be started after a defined amount of time since creation.|
+|DelayedStartController|Allows a script to be started after defined amount of time.|
 |ProximityStartController|Allows a script to be started when a player is located close enough to a target location.|
 |HoursRangeStartController|A parent script can be started only if the current daytime is within the predefined range.|
 |AreaBasedStartController|If a player is in one of predefined zones a script can be run.|
