@@ -1,5 +1,5 @@
 * Scripts
-    + _ScriptBase_
+    + [_ScriptBase_](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase)
     + BasicScript
     + CalloutScriptBase
     + CaseController
