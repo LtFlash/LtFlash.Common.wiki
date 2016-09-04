@@ -31,3 +31,6 @@ class MyScript : BasicScript
     }
 }
 ```
+
+## Remarks
+* When you want to finish the script don't call _End()_ directly. Use _SetScriptFinished(bool)_ instead.
