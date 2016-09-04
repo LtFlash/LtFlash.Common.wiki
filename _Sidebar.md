@@ -6,8 +6,8 @@
         + CaseController
         + CasesAggregator
     * Managers
-        + RandomScriptManager
-        + TimerBasedScriptManager
-        + SequentialScriptManager
-        + AdvancedScriptManager
+        + RandomSM
+        + TimerBasedSM
+        + SequentialSM
+        + AdvancedSM
     * ScriptStartControllers
