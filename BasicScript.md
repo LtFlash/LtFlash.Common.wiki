@@ -4,9 +4,9 @@ _BasicScript_ represents the simplest form of a script. It allows to create scri
 
 ### Functions
 
-|Name|Description|
-|----|------------|
-|SetScriptFinished(bool completed)|Sets _HasFinished_ to true, sets _Completed_ property to value of _completed_, calls _End()_ and stops the execution of the script.|
+|Access|Name|Description|
+|---|----|------------|
+|public|_void_ __SetScriptFinished(bool completed)__|Sets _HasFinished_ to true, sets _Completed_ property to value of _completed_, calls _End()_ and stops the execution of the script.|
 
 ## Example
 
