@@ -1,3 +1,4 @@
+## Description
 _BasicScript_ represents the simplest form of a script. It allows to create scripts which don't need complicated mechanism of initialization (like in _CalloutScriptBase_). This script inherits from _ScriptBase_.
 
 ## Members
