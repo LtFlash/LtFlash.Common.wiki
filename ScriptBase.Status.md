@@ -9,7 +9,7 @@ _IScriptStatus_ contains of the following members:
 * _EInitModels_ __InitModel__: the way of starting the script by the AdvancedScriptManager.
 
 
-The _Status_ property might be used to dynamically change the path of execution within list of scripts registered to _AdvancedScriptManager_. It can be achieved by editing the content of _NextScripts_ list.
+The _Status_ property might be used to dynamically change the path of execution within list of scripts registered to _AdvancedScriptManager_. It can be achieved by editing the content of _NextScripts_ list. Make sure entries on the list are not doubled!
 ```
 public override void Process()
 {
