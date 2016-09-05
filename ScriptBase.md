@@ -13,7 +13,7 @@ Base class for all script classes. It contains basic properties, declares abstra
 |public|_bool_ __HasFinishedSuccessfully__|Returns _HasFinished_ && _Completed_|
 |public|_bool_ __HasFinishedUnsuccessfully__|Returns _HasFinished && !Completed_|
 |public|_bool_ __IsRunning__|Equals true if the script is being executed.|
-|public|[_IScriptStatus_ __Status__](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase.Status)||
+|public|[_IScriptStatus_ __Attributes__](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptBase.Attributes)||
 |protected virtual|_IScriptStartController_ __StartController__|Holds instance of a start contoller.|
 |protected|_Vector3_ __PlayerPos__|Returns current position of a player.|
 
