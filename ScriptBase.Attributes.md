@@ -10,8 +10,10 @@ _ScriptBase.Attributes_ is a property member of _ScriptBase_. It represents a va
 |public|_List\<string\>_ __NextScripts__|List of _Ids_ of scripts that will be started after the current one.|
 |public|_List\<string\>_ __ScriptsToFinishPriorThis__|Defines scripts which are necessary to be successfully finished before starting this script.|
 |public|_EInitModels_ __InitModel__|The way of starting the script by the _AdvancedScriptManager_.|
+
 ## Remarks
-The _Status_ property might be used to dynamically change the path of execution within list of scripts registered to _AdvancedScriptManager_. It can be achieved by editing the content of _NextScripts_ list. Make sure entries on the list are not doubled!
+The _Attributes_ property might be used to dynamically change the path of execution within list of scripts registered to _AdvancedScriptManager_. It can be achieved by editing the content of _NextScripts_ list. Make sure entries on the list are not doubled!
+
 ## Example:
 ### Next script to start
 ```
