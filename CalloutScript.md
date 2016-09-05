@@ -1,6 +1,8 @@
 ## Description
 A script that is very similar to _Callout_ class known from LCPD:FR and LSPD:FR. Refinements and extended functionality makes it easier to create independent callouts.
 
+[Source code](https://github.com/LtFlash/LtFlash.Common/blob/master/LtFlash.Common/ScriptManager/Scripts/CalloutScript.cs)
+
 ## Members
 ### Properties
 |Access|Name|Description|
