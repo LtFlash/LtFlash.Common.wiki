@@ -15,10 +15,8 @@ This example shows how to allow _MyScript_ to be started only between 10PM and 6
 ```
 class MyScript : BasicScript
 {
-    public MyScript()
-    {
-        StartController = new HoursRangeStartController(TimeSpan.Parse("22:00"), TimeSpan.Parse("06:00"));
-    }
+    protected override IScriptStartController StartController
+        => new HoursRangeStartController(TimeSpan.Parse("22:00"), TimeSpan.Parse("06:00"));
 
     public override void Initialize()
     {
