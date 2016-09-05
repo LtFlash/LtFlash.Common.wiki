@@ -2,13 +2,14 @@
 _ScriptBase.Attributes_ is a property member of _ScriptBase_. It represents a variable of type that implements _IScriptAttributes_ which stores parameters used by script managers to determine how to cooperate with said script.
 
 ## Members
-* _string_ __Id__: defines an unique identifier of a script,
-* _double_ __TimerIntervalMax__: maximal interval to calculate random interval by timer-based starters,
-* _double_ __TimerIntervalMin__: minimal interval,
-* _List\<string\>_ __NextScripts__: list of id's of scripts that will be started after the current one,
-* _List\<string\>_ __ScriptsToFinishPriorThis__: defines scripts which are necessary to be successfully finished before starting this script,
-* _EInitModels_ __InitModel__: the way of starting the script by the AdvancedScriptManager.
-
+|Access|Name|Description|
+|----|----|----|
+|public|_string_ __Id__|Defines an unique identifier of a script.|
+|public|_double_ __TimerIntervalMax__|Maximal interval to calculate random interval by timer-based starters.|
+|public|_double_ __TimerIntervalMin__|Minimal interval.|
+|public|_List\<string\>_ __NextScripts__|List of _Ids_ of scripts that will be started after the current one.|
+|public|_List\<string\>_ __ScriptsToFinishPriorThis__|Defines scripts which are necessary to be successfully finished before starting this script.|
+|public|_EInitModels_ __InitModel__|The way of starting the script by the _AdvancedScriptManager_.|
 ## Remarks
 The _Status_ property might be used to dynamically change the path of execution within list of scripts registered to _AdvancedScriptManager_. It can be achieved by editing the content of _NextScripts_ list. Make sure entries on the list are not doubled!
 ## Example:
