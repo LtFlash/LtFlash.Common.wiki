@@ -1,4 +1,4 @@
-_ScriptBase.Status_ is a property member of _ScriptBase_. It represents a variable of type that implements _IScriptStatus_ which stores parameters used by script managers to determine how to cooperate with said script.
+_ScriptBase.Attributes_ is a property member of _ScriptBase_. It represents a variable of type that implements _IScriptAttributes_ which stores parameters used by script managers to determine how to cooperate with said script.
 
 _IScriptStatus_ contains of the following members:
 * _string_ __Id__: defines an unique identifier of a script,
