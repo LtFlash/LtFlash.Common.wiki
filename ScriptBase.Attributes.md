@@ -8,7 +8,7 @@ _ScriptBase.Attributes_ is a property member of _ScriptBase_. It represents a va
 |public|_double_ __TimerIntervalMax__|Maximal interval to calculate random interval by timer-based starters.|
 |public|_double_ __TimerIntervalMin__|Minimal interval.|
 |public|_List\<string\>_ __NextScripts__|List of _Ids_ of scripts that will be started after the current one.|
-|public|_List\<string\>_ __ScriptsToFinishPriorThis__|Defines scripts which are necessary to be successfully finished before starting this script.|
+|public|_List\<List\<string\>\>_ __ScriptsToFinishPriorThis__|Defines scripts which are necessary to be successfully finished before starting this script.|
 |public|_EInitModels_ __InitModel__|The way of starting the script by the _AdvancedScriptManager_.|
 
 ## Remarks
