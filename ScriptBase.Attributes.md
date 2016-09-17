@@ -19,8 +19,8 @@ The _Attributes_ property might be used to dynamically change the path of execut
 ```
 public override void Process()
 {
-    if(optionOne) this.Status.Add("script1");
-    else this.Status.Add("script2");
+    if(optionOne) this.Attributes.NextScripts.Add("script1");
+    else this.Attributes.NextScripts.Add("script2");
 }
 ```
 In this example when `optionOne == true` the next script will be "script1", otherwise "script2" will be started when this script finish it's execution.
