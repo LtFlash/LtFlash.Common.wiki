@@ -17,7 +17,7 @@ _BasicScript_ represents the simplest form of a script. It allows to create scri
 
 ## Example
 
-```
+```csharp
 class MyScript : BasicScript
 {
     public override void Initialize()
