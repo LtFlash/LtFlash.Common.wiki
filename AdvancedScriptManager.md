@@ -1,5 +1,5 @@
 ## Description
-_AdvancedScriptManager_ offers superior control over how your scripts are managed. You might choose different initialization models, start delay, define an execution path of registered scripts.
+_AdvancedScriptManager_ offers superior control over your scripts. You might choose different initialization models, start delay, define an execution path of registered scripts. These features allow you to build complicated structure of subsequent scripts which might be a part of an independent story mode or a detective mod.
 
 [Source code](https://github.com/LtFlash/LtFlash.Common/blob/master/LtFlash.Common/ScriptManager/Managers/AdvancedScriptManager.cs)
 ## Members
@@ -7,18 +7,18 @@ _AdvancedScriptManager_ offers superior control over how your scripts are manage
 ### Properties
 |Access|Name|Description|
 |---|---|---|
-|public|_bool_ __IsRunning__||
-|public|_double_ __DefaultTimerIntervalMin__||
-|public|_double_ __DefaultTimerIntervalMax__||
-|public|_bool_ __AutoSwapFromSequentialToTimer__||
-|public|_bool_ __HasFinished__||
+|public|_bool_ __IsRunning__|Returns __true__ if the instance is running.|
+|public|_double_ __DefaultTimerIntervalMin__|Defines default minimal value of a timer interval for _TimerBased InitModel_.|
+|public|_double_ __DefaultTimerIntervalMax__|Defines default maximal value of a timer interval for _TimerBased InitModel_.|
+|public|_bool_ __AutoSwapFromSequentialToTimer__|If set to true any script with _InitModel.Sequential_ which finish unsuccessfully will change it's _InitModel_ to _TimerBased_.|
+|public|_bool_ __HasFinished__|Returns __true__ if the scripts execution path has reached it's end.|
 ### Functions
 |Access|Name|Description|
 |---|---|---|
 |public|_void_ __AddScript(Type typeOfIScript, IScriptAttributes attrib)__ + overloads||
-|public|_void_ __Start()__||
-|public|_void_ __StartScript(string id)__||
-|public|_bool_ __HasScriptFinished(string id)__||
+|public|_void_ __Start()__|Starts executing scripts from the first on the list.|
+|public|_void_ __StartScript(string id)__|Starts executing scripts from a script with given _id_.|
+|public|_bool_ __HasScriptFinished(string id)__|Returns __true__ if a script with given _id_ has finished it's execution.|
 
 ## Example
 ```csharp
@@ -38,4 +38,6 @@ attrib2.TimerIntervalMin = 60000;
 attrib2.TimerIntervalMax = 180000;
 
 manager.AddScript(typeof(MyScript), attrib2);
+
+manager.Start();
 ```
