@@ -16,7 +16,7 @@ A script that is very similar to _Callout_ class known from LCPD:FR and LSPD:FR.
 |Access|Name|Description|
 |---|---|---|
 |public|_void_ __SetScriptFinished(bool completed)__||
-|protected|void_ __ShowAreaBlip(Vector3 position, float radius, bool zoomOutMinimap = true, bool flashMinimap = true)__||
+|protected|_void_ __ShowAreaBlip(Vector3 position, float radius, bool zoomOutMinimap = true, bool flashMinimap = true)__||
 |protected|_void_ __ShowAreaWithRoute(Vector3 position, float radius, Color color)__||
 |protected|_void_ __RemoveAreaBlipWithRoute()__||
 |protected|_void_ __DisplayCalloutInfo(string text)__||
