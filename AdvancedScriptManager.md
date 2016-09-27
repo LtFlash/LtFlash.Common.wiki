@@ -15,7 +15,7 @@ _AdvancedScriptManager_ offers superior control over your scripts. You might cho
 ### Functions
 |Access|Name|Description|
 |---|---|---|
-|public|_void_ __AddScript(Type typeOfIScript, IScriptAttributes attrib)__ + overloads||
+|public|_void_ __AddScript(Type typeOfIScript, IScriptAttributes attrib)__ + overloads|Adds a new script with it's attributes. Remember that a type of _typeOfIScript_ has to implement _IScript_ interface. Otherwise an exception will be thrown.|
 |public|_void_ __Start()__|Starts executing scripts from the first on the list.|
 |public|_void_ __StartScript(string id)__|Starts executing scripts from a script with given _id_.|
 |public|_bool_ __HasScriptFinished(string id)__|Returns __true__ if a script with given _id_ has finished it's execution.|
