@@ -12,3 +12,5 @@
         + [AdvancedSM](https://github.com/LtFlash/LtFlash.Common/wiki/AdvancedScriptManager)
     * [ScriptStartControllers](https://github.com/LtFlash/LtFlash.Common/wiki/ScriptStartControllers)
     * Usage examples
+- Logging
+    * [PerformanceLogger](https://github.com/LtFlash/LtFlash.Common/wiki/PerformanceLogger)
