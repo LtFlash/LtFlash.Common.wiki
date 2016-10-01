@@ -1,5 +1,5 @@
 ## Description
-_PerformanceLogger_ is a tool class which can be used for profiling your code to determine execution times of blocks of code.
+_PerformanceLogger_ is a tool class which can be used for profiling execution times of blocks of code.
 
 [Source code](https://github.com/LtFlash/LtFlash.Common/blob/master/LtFlash.Common/Logging/PerformanceLogger.cs)
 
